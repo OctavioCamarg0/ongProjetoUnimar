@@ -1,29 +1,24 @@
 {
-  "name": "ongprojetounimar",
-  "version": "1.0.0",
+  "name": "ong-projeto-unimar",
   "private": true,
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vp dev",
+    "api": "node server/index.js",
     "build": "vp build",
     "preview": "vp preview",
-    "prepare": "vp config",
-    "api": "node server/index.js"
+    "db:seed": "node server/scripts/seed-demo-user.js"
   },
   "dependencies": {
-    "cors": "^2.8.6",
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0"
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.1"
   },
   "devDependencies": {
-    "vite": "catalog:",
-    "vite-plus": "catalog:"
-  },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.23.0",
-      "onFail": "download"
-    }
+    "vite": "^6.0.0"
   }
 }
